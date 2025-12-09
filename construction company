@@ -1,0 +1,65 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>K&J General Contractors — Project Gallery</title>
+<link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+<header class="site-header">
+<div class="container header-inner">
+<a href="index.html" class="brand">K&J General Contractors</a>
+<nav class="main-nav">
+<ul>
+<li><a href="index.html#services">Services</a></li>
+<li><a href="projects.html" class="active">Projects</a></li>
+<li><a href="index.html#portfolio">Portfolio</a></li>
+<li><a href="index.html#about">About</a></li>
+<li><a href="index.html#contact">Contact</a></li>
+</ul>
+</nav>
+</div>
+</header>
+
+<main class="container section">
+<h1>Our Projects</h1>
+<p class="section-sub">Recent jobs completed by K&J General Contractors. Click any image to enlarge.</p>
+
+<div class="gallery-grid" id="projectGallery">
+<!-- UPLOAD YOUR PHOTOS HERE -->
+<figure class="gallery-item">
+<img src="images/project1.jpg"
+alt="Crown molding installation in living room"
+data-large="images/project1-large.jpg">
+<figcaption>Living room crown molding — San Jose</figcaption>
+</figure>
+
+<figure class="gallery-item">
+<img src="images/project2.jpg"
+alt="Custom built-in shelving"
+data-large="images/project2-large.jpg">
+<figcaption>Custom built-in shelving — Santa Clara</figcaption>
+</figure>
+
+<!-- Add more <figure> items as you upload projects -->
+</div>
+</main>
+
+<!-- Lightbox (reused same code for consistency) -->
+<div id="lightbox" class="lightbox" aria-hidden="true">
+<button id="lightboxClose" class="lightbox-close">✕</button>
+<img id="lightboxImg" src="" alt="">
+<p id="lightboxCaption"></p>
+</div>
+
+<footer class="site-footer">
+<div class="container footer-inner">
+<p>© <span id="year"></span> K&J General Contractors</p>
+</div>
+</footer>
+
+<script src="scripts.js" defer></script>
+</body>
+</html>
